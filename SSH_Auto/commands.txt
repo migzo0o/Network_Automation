@@ -1,0 +1,8 @@
+sys
+snmp-agent sys-info version v2c
+snmp-agent community read zabbixSNMP
+snmp-agent protocol source-status all-interface
+ret
+sa
+Y
+

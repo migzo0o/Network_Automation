@@ -1,0 +1,78 @@
+2026-02-13 12:27:24 | INFO | 10.10.0.41 | CONNETING SSH
+2026-02-13 12:27:24 | INFO | Connected (version 2.0, client -)
+2026-02-13 12:27:35 | INFO | Authentication (password) successful!
+2026-02-13 12:27:35 | INFO | 10.10.0.41 | CONNETED SSH
+2026-02-13 12:27:44 | INFO | 10.10.0.41 | Configurations sent successfully : /n
+Info: The max number of VTY users is 10, and the number
+      of current VTY users on line is 1.
+      The current login time is 2021-06-08 01:07:34+00:00.
+Info: Lastest accessed IP: 10.10.0.23  Time: 2021-06-08 00:58:01  Password will expire in: -
+
+Info: Smart-upgrade is currently disabled. Enable Smart-upgrade to get recommended version information.
+<HUAWEI>screen-length 0 temp
+Info: The configuration takes effect on the current user terminal interface only.
+<HUAWEI>sys
+Enter system view, return user view with Ctrl+Z.
+[HUAWEI]
+[HUAWEI]snmp-agent sys-info version v2c
+Warning: SNMPv1/SNMPv2c is not secure, and it is recommended to use SNMPv3.
+[HUAWEI]
+[HUAWEI]snmp-agent community read zabbixSNMP
+[HUAWEI]
+[HUAWEI]snmp-agent protocol source-status all-interface
+Warning: It will allowed all accessible network to access the device.
+[HUAWEI]
+[HUAWEI]ret
+<HUAWEI>
+<HUAWEI>sa
+The current configuration will be written to flash:/vrpcfg.zip.
+Are you sure to continue?[Y/N]
+Error: Please choose 'YES' or 'NO' first before pressing 'Enter'. [Y/N]:Y
+Now saving the current configuration to the slot 0..
+Save the configuration successfully.
+<HUAWEI>
+<HUAWEI>
+<HUAWEI>
+<HUAWEI>
+2026-02-13 12:27:49 | INFO | 10.10.0.42 | CONNETING SSH
+2026-02-13 12:28:10 | INFO | 10.10.0.42 | ERROR SSH: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-02-13 12:28:10 | INFO | 10.10.0.42 | Failure: 'NoneType' object has no attribute 'open_session'
+2026-02-13 12:28:10 | INFO | 10.10.0.41 | CONNETING SSH
+2026-02-13 12:28:10 | INFO | Connected (version 2.0, client -)
+2026-02-13 12:28:21 | INFO | Authentication (password) successful!
+2026-02-13 12:28:21 | INFO | 10.10.0.41 | CONNETED SSH
+2026-02-13 12:28:30 | INFO | 10.10.0.41 | Configurations sent successfully : /n
+Info: The max number of VTY users is 10, and the number
+      of current VTY users on line is 1.
+      The current login time is 2021-06-08 01:08:20+00:00.
+Info: Lastest accessed IP: 10.10.0.23  Time: 2021-06-08 01:07:34  Password will expire in: -
+
+Info: Smart-upgrade is currently disabled. Enable Smart-upgrade to get recommended version information.
+<HUAWEI>screen-length 0 temp
+Info: The configuration takes effect on the current user terminal interface only.
+<HUAWEI>sys
+Enter system view, return user view with Ctrl+Z.
+[HUAWEI]
+[HUAWEI]snmp-agent sys-info version v2c
+Warning: SNMPv1/SNMPv2c is not secure, and it is recommended to use SNMPv3.
+[HUAWEI]
+[HUAWEI]snmp-agent community read zabbixSNMP
+[HUAWEI]
+[HUAWEI]snmp-agent protocol source-status all-interface
+Warning: It will allowed all accessible network to access the device.
+[HUAWEI]
+[HUAWEI]ret
+<HUAWEI>
+<HUAWEI>sa
+The current configuration will be written to flash:/vrpcfg.zip.
+Are you sure to continue?[Y/N]
+Error: Please choose 'YES' or 'NO' first before pressing 'Enter'. [Y/N]:Y
+Now saving the current configuration to the slot 0.
+Save the configuration successfully.
+<HUAWEI>
+<HUAWEI>
+<HUAWEI>
+<HUAWEI>
+2026-02-13 12:28:35 | INFO | 10.10.0.42 | CONNETING SSH
+2026-02-13 12:28:56 | INFO | 10.10.0.42 | ERROR SSH: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+2026-02-13 12:28:56 | INFO | 10.10.0.42 | Failure: 'NoneType' object has no attribute 'open_session'
